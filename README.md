@@ -4,7 +4,7 @@
 
 <br/>
 
-**CREATIVE FRONT-END DEVELOPER** &nbsp; / &nbsp; **UX/UI DESIGNER** &nbsp; / &nbsp; **WEB EXPERIENCES**
+**SENIOR FULL-STACK WEB DEVELOPER** &nbsp; / &nbsp; **WORDPRESS + PHP** &nbsp; / &nbsp; **CREATIVE ENGINEERING**
 
 Based in Caracas, Venezuela · Working remotely with international teams
 
@@ -18,20 +18,20 @@ Based in Caracas, Venezuela · Working remotely with international teams
 
 ## Design with character. Code with purpose.
 
-I'm a front-end developer with **7 years of web development experience**, **12 years working remotely**, and nearly **8 years collaborating with a US-based company through Techno Global**. My professional work at Techno Global includes **React, TypeScript, JavaScript, PHP, SQL, WordPress, testing and CI/CD**. I also bring 13+ years of digital design and UX/UI experience to interface engineering.
+I'm a senior full-stack web developer with **14 years of WordPress experience**, **9 years of PHP** and **8 years across front-end and back-end development**. My professional background spans **React (4.5 years), Angular 17+ (5), C#/.NET (7), TypeScript, SQL Server, REST APIs, testing and Git/CI/CD (10)** across multiple roles. I also bring 13+ years of visual design and UX/UI experience. I work remotely with international teams. Independent portfolio labs are explicitly separate from professional client work.
 
 My approach balances expressive typography and thoughtful interaction with accessibility, performance, and the technical details that make a website work beautifully.
 
 **TECHNICAL EXPERTISE → EVIDENCE** — Follow each capability directly to the code, interactive demo, or quality checks behind it.  
 [**Explore the evidence on Home ↗**](https://daniela-frias-creative-developer.pages.dev/en/#expertise) · [**About / Professional Experience ↗**](https://daniela-frias-creative-developer.pages.dev/en/about/)
 
-`VISUAL THINKING` &nbsp; × &nbsp; `FRONT-END DEVELOPMENT` &nbsp; × &nbsp; `CREATIVE INTERACTION`
+`PHP / WORDPRESS` &nbsp; × &nbsp; `FULL-STACK SYSTEMS` &nbsp; × &nbsp; `AI-ASSISTED ENGINEERING`
 
 ---
 
 ### 02 / SELECTED WORK
 
-**Six projects. Six visual directions. One consistent standard of craft.**  
+**Selected visual work, supported by independent engineering labs with inspectable source and tests.**  
 Explore the case studies on my bilingual portfolio.
 
 <table>
@@ -79,14 +79,17 @@ Explore the case studies on my bilingual portfolio.
 
 <img src="./assets/toolkit-board.svg" alt="Development: HTML, CSS, JavaScript, PHP, Astro and WordPress. Design: UX/UI, art direction, Figma and prototyping. Workflow: Git, GitHub, Linux, VS Code, QA and performance." width="100%" />
 
-**Front-end:** JavaScript · TypeScript · React · HTML · CSS · Astro · Responsive UI  
-**Backend & data:** PHP · SQL · WordPress · REST APIs  
-**Engineering practices:** Testing · Git · GitHub · CI/CD · Accessibility · Performance  
+**Front-end:** JavaScript · TypeScript · React · Angular · HTML · CSS · Astro · Responsive UI  
+**Backend & data:** PHP · WordPress · C#/.NET · ASP.NET Core · SQL Server · MySQL · REST APIs  
+**Engineering practices:** xUnit · Testing · Git · GitHub · CI/CD · Azure · Accessibility · Performance  
+**AI-assisted engineering:** OpenAI Codex · OpenCode · Claude · LLM-assisted debugging, code review, documentation and agentic workflows with human oversight  
 **Design:** UX/UI · Figma · Prototyping · Design systems
 
 <sub>These are professionally used skills confirmed by me; the independent engineering labs are separate portfolio demonstrations built with original, synthetic data. No confidential employer material is published.</sub>
 
-**ENGINEERING PRACTICE / EXPLORE THE CASE STUDIES**  
+**ENGINEERING PRACTICE / EXPLORE THE CASE STUDIES**
+
+The complete Angular/.NET and original AI-agent demonstrations are planned work, not yet public implementations. See the [senior engineering evidence roadmap](https://github.com/Puchikboom/daniela-frias-creative-developer/blob/main/SENIOR-ENGINEERING-ROADMAP.md) after release.  
 [Editorial engineering overview — EN](https://daniela-frias-creative-developer.pages.dev/en/engineering/) · [Versión en español](https://daniela-frias-creative-developer.pages.dev/es/engineering/)  
 [Pulse Studio 2.0 — React + TypeScript + PHP/SQLite](https://github.com/Puchikboom/daniela-frias-creative-developer/tree/main/labs/pulse-studio) · [Forma Studio — WordPress + PHP](https://github.com/Puchikboom/daniela-frias-creative-developer/tree/main/labs/forma-studio)
 
