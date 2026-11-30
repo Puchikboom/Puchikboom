@@ -89,7 +89,7 @@ Explore the case studies on my bilingual portfolio.
 
 **ENGINEERING PRACTICE / EXPLORE THE CASE STUDIES**
 
-The complete Angular/.NET and original AI-agent demonstrations are planned work, not yet public implementations. See the [senior engineering evidence roadmap](https://github.com/Puchikboom/daniela-frias-creative-developer/blob/main/SENIOR-ENGINEERING-ROADMAP.md) after release.  
+Angular 18 + ASP.NET Core 8 and a read-only repository-inspection prototype are now available as independent source examples. They are **local prototypes**, not production-ready enterprise or autonomous-agent deployments. See the [engineering roadmap](https://github.com/Puchikboom/daniela-frias-creative-developer/blob/main/SENIOR-ENGINEERING-ROADMAP.md) for the remaining production and security milestones.  
 [Editorial engineering overview — EN](https://daniela-frias-creative-developer.pages.dev/en/engineering/) · [Versión en español](https://daniela-frias-creative-developer.pages.dev/es/engineering/)  
 [Pulse Studio 2.0 — React + TypeScript + PHP/SQLite](https://github.com/Puchikboom/daniela-frias-creative-developer/tree/main/labs/pulse-studio) · [Forma Studio — WordPress + PHP](https://github.com/Puchikboom/daniela-frias-creative-developer/tree/main/labs/forma-studio)
 
