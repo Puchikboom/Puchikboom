@@ -25,7 +25,7 @@ My approach balances expressive typography and thoughtful interaction with acces
 **TECHNICAL EXPERTISE → EVIDENCE** — Follow each capability directly to the code, interactive demo, or quality checks behind it.  
 [**Explore the evidence on Home ↗**](https://daniela-frias-creative-developer.pages.dev/en/#expertise) · [**About / Professional Experience ↗**](https://daniela-frias-creative-developer.pages.dev/en/about/)
 
-`PHP / WORDPRESS` &nbsp; × &nbsp; `FULL-STACK SYSTEMS` &nbsp; × &nbsp; `CREATIVE INTERACTION`
+`PHP / WORDPRESS` &nbsp; × &nbsp; `FULL-STACK SYSTEMS` &nbsp; × &nbsp; `AI-ASSISTED ENGINEERING`
 
 ---
 
@@ -82,6 +82,7 @@ Explore the case studies on my bilingual portfolio.
 **Front-end:** JavaScript · TypeScript · React · Angular · HTML · CSS · Astro · Responsive UI  
 **Backend & data:** PHP · WordPress · C#/.NET · ASP.NET Core · SQL Server · MySQL · REST APIs  
 **Engineering practices:** xUnit · Testing · Git · GitHub · CI/CD · Azure · Accessibility · Performance  
+**AI-assisted engineering:** OpenAI Codex · OpenCode · Claude · LLM-assisted debugging, code review, documentation and agentic workflows with human oversight  
 **Design:** UX/UI · Figma · Prototyping · Design systems
 
 <sub>These are professionally used skills confirmed by me; the independent engineering labs are separate portfolio demonstrations built with original, synthetic data. No confidential employer material is published.</sub>
