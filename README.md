@@ -95,6 +95,21 @@ Angular 18 + ASP.NET Core 8 and a read-only repository-inspection prototype are 
 
 <sub>Original source projects are available on the main branch. Pulse Studio 2.0 has interactive, filtered analytics, safe CSV export and a browser-only demo with responsive and accessibility checks; ThreadLab has browser checks. Forma Studio passes disposable WordPress/MySQL integration tests. These independent exercises are separate from confidential professional work.</sub>
 
+#### Independent engineering repositories
+
+Standalone, original portfolio projects with source, setup instructions and reproducible CI. These are public engineering demonstrations, not claims of production deployment or client work.
+
+| Project | Engineering focus | Verification |
+| --- | --- | --- |
+| [wordpress-security-auditor](https://github.com/Puchikboom/wordpress-security-auditor) | WordPress security auditing | [CI](https://github.com/Puchikboom/wordpress-security-auditor/actions) |
+| [website-qa-auditor](https://github.com/Puchikboom/website-qa-auditor) | Website quality assurance and automated checks | [CI](https://github.com/Puchikboom/website-qa-auditor/actions) |
+| [typed-api-contract-checker](https://github.com/Puchikboom/typed-api-contract-checker) | Typed API contract validation | [CI](https://github.com/Puchikboom/typed-api-contract-checker/actions) |
+| [operations-hub](https://github.com/Puchikboom/operations-hub) | Angular + ASP.NET Core application architecture | [CI](https://github.com/Puchikboom/operations-hub/actions) |
+| [pulse-studio](https://github.com/Puchikboom/pulse-studio) | React/TypeScript analytics and PHP/SQLite backend | [CI](https://github.com/Puchikboom/pulse-studio/actions) |
+| [forma-studio](https://github.com/Puchikboom/forma-studio) | WordPress/PHP integration and plugin engineering | [CI](https://github.com/Puchikboom/forma-studio/actions) |
+| [repo-review-agent](https://github.com/Puchikboom/repo-review-agent) | Read-only repository inspection and review automation | [CI](https://github.com/Puchikboom/repo-review-agent/actions) |
+
+
 ---
 
 ### 04 / THE PLAYGROUND
