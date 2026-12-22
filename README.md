@@ -108,6 +108,9 @@ Standalone, original portfolio projects with source, setup instructions and repr
 | [pulse-studio](https://github.com/Puchikboom/pulse-studio) | React/TypeScript analytics and PHP/SQLite backend | [CI](https://github.com/Puchikboom/pulse-studio/actions) |
 | [forma-studio](https://github.com/Puchikboom/forma-studio) | WordPress/PHP integration and plugin engineering | [CI](https://github.com/Puchikboom/forma-studio/actions) |
 | [repo-review-agent](https://github.com/Puchikboom/repo-review-agent) | Read-only repository inspection and review automation | [CI](https://github.com/Puchikboom/repo-review-agent/actions) |
+| [react-api-studio](https://github.com/Puchikboom/react-api-studio) | React 19, TypeScript, real static JSON fetch and browser interaction tests | [CI](https://github.com/Puchikboom/react-api-studio/actions) |
+| [threadlab-configurator](https://github.com/Puchikboom/threadlab-configurator) | Astro, bilingual interactive SVG garment configurator and model tests | [CI](https://github.com/Puchikboom/threadlab-configurator/actions) |
+| [data-analysis-lab](https://github.com/Puchikboom/data-analysis-lab) | Client-side analytics, filters and deterministic data-model tests | [CI](https://github.com/Puchikboom/data-analysis-lab/actions) |
 
 
 ---
