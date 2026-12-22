@@ -115,6 +115,9 @@ Standalone, original portfolio projects with source, setup instructions and repr
 | [sentinel-qa](https://github.com/Puchikboom/sentinel-qa) | Static release gates, size budgets, regression comparison and JUnit/HTML reports | [CI](https://github.com/Puchikboom/sentinel-qa/actions) |
 | [gamevault](https://github.com/Puchikboom/gamevault) | Local-first game library, SQLite, JSON API and optimistic concurrency | [CI](https://github.com/Puchikboom/gamevault/actions) |
 | [enterprise-core](https://github.com/Puchikboom/enterprise-core) | Angular, ASP.NET Core and transactional PostgreSQL approval workflow | [CI](https://github.com/Puchikboom/enterprise-core/actions) |
+| [querylab](https://github.com/Puchikboom/querylab) | PostgreSQL keyset pagination, indexing, query-plan comparison and measured benchmarks | [CI](https://github.com/Puchikboom/querylab/actions) |
+| [a11y-inspector](https://github.com/Puchikboom/a11y-inspector) | Playwright and axe automated accessibility checks across desktop/mobile | [CI](https://github.com/Puchikboom/a11y-inspector/actions) |
+| [eventflow](https://github.com/Puchikboom/eventflow) | Transactional outbox, RabbitMQ confirmations and idempotent consumer | [CI](https://github.com/Puchikboom/eventflow/actions) |
 
 
 ---
