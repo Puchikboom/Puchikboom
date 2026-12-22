@@ -111,6 +111,10 @@ Standalone, original portfolio projects with source, setup instructions and repr
 | [react-api-studio](https://github.com/Puchikboom/react-api-studio) | React 19, TypeScript, real static JSON fetch and browser interaction tests | [CI](https://github.com/Puchikboom/react-api-studio/actions) |
 | [threadlab-configurator](https://github.com/Puchikboom/threadlab-configurator) | Astro, bilingual interactive SVG garment configurator and model tests | [CI](https://github.com/Puchikboom/threadlab-configurator/actions) |
 | [data-analysis-lab](https://github.com/Puchikboom/data-analysis-lab) | Client-side analytics, filters and deterministic data-model tests | [CI](https://github.com/Puchikboom/data-analysis-lab/actions) |
+| [wp2astro-migration-engine](https://github.com/Puchikboom/wp2astro-migration-engine) | Offline WordPress WXR content staging, media inventory and redirect planning | [CI](https://github.com/Puchikboom/wp2astro-migration-engine/actions) |
+| [sentinel-qa](https://github.com/Puchikboom/sentinel-qa) | Static release gates, size budgets, regression comparison and JUnit/HTML reports | [CI](https://github.com/Puchikboom/sentinel-qa/actions) |
+| [gamevault](https://github.com/Puchikboom/gamevault) | Local-first game library, SQLite, JSON API and optimistic concurrency | [CI](https://github.com/Puchikboom/gamevault/actions) |
+| [enterprise-core](https://github.com/Puchikboom/enterprise-core) | Angular, ASP.NET Core and transactional PostgreSQL approval workflow | [CI](https://github.com/Puchikboom/enterprise-core/actions) |
 
 
 ---
