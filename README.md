@@ -141,6 +141,7 @@ Standalone, original portfolio projects with source, setup instructions and repr
 | [localai-studio](https://github.com/Puchikboom/localai-studio) | Local model workspace, streaming, persistent conversations | [CI](https://github.com/Puchikboom/localai-studio/actions/runs/49373038700) |
 | [modelbench](https://github.com/Puchikboom/modelbench) | Reproducible local model evaluation and measured latency | [CI](https://github.com/Puchikboom/modelbench/actions/runs/49374536529) |
 | [Evidence API](https://github.com/Puchikboom/daniela-frias-creative-developer/tree/main/labs/evidence-api) | FastAPI / SQLite FTS5 lexical retrieval, citations and abstention | [CI](https://github.com/Puchikboom/daniela-frias-creative-developer/actions/runs/51120815622) |
+| [Observability Hub](https://github.com/Puchikboom/daniela-frias-creative-developer/tree/main/labs/observability-hub) | Real HTTP fault scenarios, bounded request traces and Docker/Prometheus metrics | [CI](https://github.com/Puchikboom/daniela-frias-creative-developer/actions/runs/51350031761) |
 
 
 ---
