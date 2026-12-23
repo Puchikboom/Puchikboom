@@ -31,7 +31,7 @@ My approach balances expressive typography and thoughtful interaction with acces
 
 ### ENGINEERING HIGHLIGHTS
 
-[**Explore all 27 technical cases ↗**](https://daniela-frias-creative-developer.pages.dev/en/engineering/) · [**11 visual projects + 3 mobile prototypes ↗**](https://daniela-frias-creative-developer.pages.dev/en/work/)
+[**Explore all 28 technical cases ↗**](https://daniela-frias-creative-developer.pages.dev/en/engineering/) · [**11 visual projects + 3 mobile prototypes ↗**](https://daniela-frias-creative-developer.pages.dev/en/work/)
 
 | Featured case | What to inspect |
 | --- | --- |
@@ -145,6 +145,7 @@ Standalone, original portfolio projects with source, setup instructions and repr
 | [CollabSpace](https://github.com/Puchikboom/daniela-frias-creative-developer/tree/main/labs/collabspace) | Bilingual editorial UX, revision conflict recovery, comments, snapshots and real HTTP/SSE synchronization | [CI](https://github.com/Puchikboom/daniela-frias-creative-developer/actions/runs/51360782827) |
 | [Identity Core](https://github.com/Puchikboom/daniela-frias-creative-developer/tree/main/labs/identity-core) | Bilingual IAM policy workspace, real local HTTP sessions, RBAC, revocation and expiry | [CI](https://github.com/Puchikboom/daniela-frias-creative-developer/actions/runs/51363020393) |
 | [Orbit ERP](https://github.com/Puchikboom/daniela-frias-creative-developer/tree/main/labs/orbit-erp) | Bilingual purchasing UX, partial receipts, transactional inventory, SQLite persistence and idempotency | [CI](https://github.com/Puchikboom/daniela-frias-creative-developer/actions/runs/51365510093) |
+| [Academy OS](https://github.com/Puchikboom/daniela-frias-creative-developer/tree/main/labs/academy-os) | Learning progression, graded assessments, SQLite persistence | [Interactive demo](https://daniela-frias-creative-developer.pages.dev/academy-os/) · [CI](https://github.com/Puchikboom/daniela-frias-creative-developer/actions/runs/51370629311) |
 
 
 ---
