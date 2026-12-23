@@ -31,7 +31,7 @@ My approach balances expressive typography and thoughtful interaction with acces
 
 ### ENGINEERING HIGHLIGHTS
 
-[**Explore all 25 technical cases ↗**](https://daniela-frias-creative-developer.pages.dev/en/engineering/) · [**11 visual projects + 3 mobile prototypes ↗**](https://daniela-frias-creative-developer.pages.dev/en/work/)
+[**Explore all 26 technical cases ↗**](https://daniela-frias-creative-developer.pages.dev/en/engineering/) · [**11 visual projects + 3 mobile prototypes ↗**](https://daniela-frias-creative-developer.pages.dev/en/work/)
 
 | Featured case | What to inspect |
 | --- | --- |
@@ -143,6 +143,7 @@ Standalone, original portfolio projects with source, setup instructions and repr
 | [Evidence AI](https://github.com/Puchikboom/daniela-frias-creative-developer/tree/main/labs/evidence-api) | Hybrid BM25 / TF-IDF retrieval, exact citations and abstention; optional local Ollama adapter (mock-tested) | [CI](https://github.com/Puchikboom/daniela-frias-creative-developer/actions/runs/51353917641) |
 | [Observability Hub](https://github.com/Puchikboom/daniela-frias-creative-developer/tree/main/labs/observability-hub) | Real HTTP fault scenarios, bounded request traces and Docker/Prometheus metrics | [CI](https://github.com/Puchikboom/daniela-frias-creative-developer/actions/runs/51350031761) |
 | [CollabSpace](https://github.com/Puchikboom/daniela-frias-creative-developer/tree/main/labs/collabspace) | Bilingual editorial UX, revision conflict recovery, comments, snapshots and real HTTP/SSE synchronization | [CI](https://github.com/Puchikboom/daniela-frias-creative-developer/actions/runs/51360782827) |
+| [Identity Core](https://github.com/Puchikboom/daniela-frias-creative-developer/tree/main/labs/identity-core) | Bilingual IAM policy workspace, real local HTTP sessions, RBAC, revocation and expiry | [CI](https://github.com/Puchikboom/daniela-frias-creative-developer/actions/runs/51363020393) |
 
 
 ---
