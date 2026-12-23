@@ -29,6 +29,23 @@ My approach balances expressive typography and thoughtful interaction with acces
 
 ---
 
+### ENGINEERING HIGHLIGHTS
+
+[**Explore all 23 technical cases ↗**](https://daniela-frias-creative-developer.pages.dev/en/engineering/) · [**11 visual projects + 3 mobile prototypes ↗**](https://daniela-frias-creative-developer.pages.dev/en/work/)
+
+| Featured case | What to inspect |
+| --- | --- |
+| [Enterprise Core](https://daniela-frias-creative-developer.pages.dev/en/engineering/cases/enterprise-core/) | Angular / .NET / PostgreSQL · concurrent approval and transactional audit |
+| [EventFlow](https://daniela-frias-creative-developer.pages.dev/en/engineering/cases/eventflow/) | Python / RabbitMQ · transactional outbox and idempotent consumption |
+| [Nexus Commerce](https://daniela-frias-creative-developer.pages.dev/en/engineering/cases/nexus-commerce/) | Node.js / SQLite · atomic inventory and idempotent checkout |
+| [Forma Studio](https://daniela-frias-creative-developer.pages.dev/en/engineering/cases/forma-studio/) | WordPress / PHP · validated inquiries and restricted REST access |
+| [Atlas API Gateway](https://daniela-frias-creative-developer.pages.dev/en/engineering/cases/atlas-api-gateway/) | ASP.NET Core / Redis · atomic request quotas |
+| [LocalAI Studio](https://daniela-frias-creative-developer.pages.dev/en/engineering/cases/localai-studio/) | FastAPI / React / Ollama · local streaming and conversation persistence |
+
+These are independent portfolio labs with synthetic data; not client deployments. Cases link to source and the corresponding test evidence.
+
+---
+
 ### 02 / SELECTED WORK
 
 **Selected visual work, supported by independent engineering labs with inspectable source and tests.**  
@@ -118,6 +135,12 @@ Standalone, original portfolio projects with source, setup instructions and repr
 | [querylab](https://github.com/Puchikboom/querylab) | PostgreSQL keyset pagination, indexing, query-plan comparison and measured benchmarks | [CI](https://github.com/Puchikboom/querylab/actions) |
 | [a11y-inspector](https://github.com/Puchikboom/a11y-inspector) | Playwright and axe automated accessibility checks across desktop/mobile | [CI](https://github.com/Puchikboom/a11y-inspector/actions) |
 | [eventflow](https://github.com/Puchikboom/eventflow) | Transactional outbox, RabbitMQ confirmations and idempotent consumer | [CI](https://github.com/Puchikboom/eventflow/actions) |
+| [nexus-commerce](https://github.com/Puchikboom/nexus-commerce) | Node.js / SQLite atomic checkout, inventory and idempotency | [CI](https://github.com/Puchikboom/nexus-commerce/actions) |
+| [forge-cms](https://github.com/Puchikboom/forge-cms) | Editorial revision history, publication and stale-edit protection | [CI](https://github.com/Puchikboom/forge-cms/actions) |
+| [atlas-api-gateway](https://github.com/Puchikboom/atlas-api-gateway) | ASP.NET Core / Redis bounded request quota | [CI](https://github.com/Puchikboom/atlas-api-gateway/actions) |
+| [localai-studio](https://github.com/Puchikboom/localai-studio) | Local model workspace, streaming, persistent conversations | [CI](https://github.com/Puchikboom/localai-studio/actions/runs/49373038700) |
+| [modelbench](https://github.com/Puchikboom/modelbench) | Reproducible local model evaluation and measured latency | [CI](https://github.com/Puchikboom/modelbench/actions/runs/49374536529) |
+| [Evidence API](https://github.com/Puchikboom/daniela-frias-creative-developer/tree/main/labs/evidence-api) | FastAPI / SQLite FTS5 lexical retrieval, citations and abstention | [CI](https://github.com/Puchikboom/daniela-frias-creative-developer/actions/runs/51120815622) |
 
 
 ---
